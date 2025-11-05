@@ -36,7 +36,8 @@ The main conclusion: While the new features (pair generation) are useful, they a
 <p>These improvements improve the user experience and expand the usability of the program.</p>
 
 * A. Improvement 
-* B. Item Main Benefit Similar to  Previous Analysis
+* B.
+* C. Item Main Benefit Similar to  Previous Analysis
 <hr>
 <p>
 * A. Testability/Randomness 
