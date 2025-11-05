@@ -40,7 +40,7 @@ The main conclusion: While the new features (pair generation) are useful, they a
 * C. Item Main Benefit Similar to  Previous Analysis
 <hr>
 <p>
-* A. Testability/Randomness 
+* A. Testability/Randomness
 * B. getopt_long() & --seed <n>
 * C. Randomness source and testability (determinism, getopt_long).
 </p>
