@@ -2,9 +2,7 @@
 
 NameGen is a C-language program designed to generate realistic Finnish names (first, middle, and surnames) from **seven distinct historical periods** (ranging from the 1860s to the 1920s).
 
----
-
-## 1. Overview and Requirements
+# 1. Overview and Requirements
 
 | Feature | Description |
 | :--- | :--- |
@@ -12,26 +10,28 @@ NameGen is a C-language program designed to generate realistic Finnish names (fi
 | **Functions** | Single Name Generation, Couples, Families. |
 | **Requirements** | The executable (`namegen.exe`) and the configuration file (`config.ini`) must be in the **same folder**. The data folder (`data/FI-fi/`) must be located within the execution directory. |
 
----
-
-## 2. Launching and Usage Modes
-
+# 2. Launching and Usage Modes
 The program recognizes two usage modes based on whether it is run with or without command-line arguments.
 
-### A. Command Line Mode (Recommended)
-
+## 2.1 Command Line Mode (Recommended)
 This is the best method for generating larger batches of names.
 
-```bash
+Running program in flags in Linux.
+namegen [FLAGS] [VALUES]
+
+Running program in flags in Window.
 namegen.exe [FLAGS] [VALUES]
 
-B. Interactive Mode
+## 2.2 Interactive Mode
 Run the program without any flags. The program will prompt you for the necessary parameters sequentially.
 
-```bash
-namegen.exe
+Running program in Linux.
+namegen
 
-3. Command Line Arguments (Flags)
+Running program in Windows.
+namegen.exe 
+
+# 3. Command Line Arguments (Flags)
 Use the flag -h to see all options directly within the program.
 
 General Flags
@@ -56,40 +56,44 @@ Flag (Short) | Flag (Long) | Purpose | Note
 -R | --random-kids | Used with -F. Randomizes the number of children (1–5). |  
 -S <num> | --fixed-kids <num> | Used with -F. Sets a fixed number of children. |  
 
-4. Example Commands
+# 4. Example Commands
 
- 1. Single Name Generation (3 names)
+ ## 4.1. Single Name Generation (3 names)
   Generate three (3) female names from period 5 (1900s), with a maximum of 2 middle names, at a 75% chance, including the year of birth.
 
-```bash
+Running program in flags in Linux.
+namegen -p 5 -g F -n 3 -A -M 2 -m 75
+
+Running program in flags in Windows.
 namegen.exe -p 5 -g F -n 3 -A -M 2 -m 75
 
-Expected Output:
- Helmi Lyydia Mäkinen (Born: 1902)
- Sofia Kerttu Laine (Born: 1908)
- Elsa Lehtonen (Born: 1905)
+Expected Output:<br>
+Helmi Lyydia Mäkinen (Born: 1902)<br>
+Sofia Kerttu Laine (Born: 1908)<br>
+Elsa Lehtonen (Born: 1905)<br>
 
-  2. Family Generation
+  ## 4.2. Family Generation
    Generate one family from period 6 (1910s), with a random number of children (1-5) and including the ages.
 
-```bash
+Running program in flags in Linux.
+namegen -p 6 -F -R -A
+
+Running program in flags in Windows.
 namegen.exe -p 6 -F -R -A
 
-Expected Output:
+Expected Output:<br>
+--- Family 1 (Period 6) ---<br>
+Father: Onni Kinnunen (Born: 1913)<br>
+Mother: Lyyli Kinnunen (Born: 1916)<br>
+Child 1 (F): Jenny Sofia Kinnunen<br>
+Child 2 (M): Hannes Kinnunen<br>
 
---- Family 1 (Period 6) ---
-Father: Onni Kinnunen (Born: 1913)
-Mother: Lyyli Kinnunen (Born: 1916)
-Child 1 (F): Jenny Sofia Kinnunen
-Child 2 (M): Hannes Kinnunen
------------------
+# 5. Interactive Mode
+When you run namegen or namegen.exe without any flags, the program starts in Interactive Mode.
 
-5. Interactive Mode
-When you run namegen.exe without any flags, the program starts in Interactive Mode.
-
-Interactive Menu Logic (Example):
-Period: Select period (1=1860s - 7=1920s, 0=Random):
-Couple/Family: Generate names for a couple (M+F)? (1=Yes, 0=No, default 0):
+Interactive Menu Logic (Example):<br>
+Period: Select period (1=1860s - 7=1920s, 0=Random):<br>
+Couple/Family: Generate names for a couple (M+F)? (1=Yes, 0=No, default 0):<br>
 ...
 
 You find latest user manual in doc folder at tar-package.
