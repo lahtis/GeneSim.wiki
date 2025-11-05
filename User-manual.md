@@ -8,7 +8,7 @@ NameGen is a C-language program designed to generate realistic Finnish names (fi
 | :--- | :--- |
 | **Usage Modes** | Command Line (batch) or Interactive Mode. |
 | **Functions** | Single Name Generation, Couples, Families. |
-| **Requirements** | The executable (`namegen.exe`) and the configuration file (`config.ini`) must be in the **same folder**. The data folder (`data/FI-fi/`) must be located within the execution directory. |
+| **Requirements** | The executable (`namegen.exe` or `namegen` ) and the configuration file (`config.ini`) must be in the **same folder**. The data folder (`data/FI-fi/`) must be located within the execution directory. |
 
 # 2. Launching and Usage Modes
 The program recognizes two usage modes based on whether it is run with or without command-line arguments.
@@ -73,10 +73,10 @@ Running program in Windows at flags.:
 
     namegen.exe -p 5 -g F -n 3 -A -M 2 -m 75
 
-    Expected Output:<br>
-    Helmi Lyydia Mäkinen (Born: 1902)<br>
-    Sofia Kerttu Laine (Born: 1908)<br>
-    Elsa Lehtonen (Born: 1905)<br>
+    Expected Output:
+    Helmi Lyydia Mäkinen (Born: 1902)
+    Sofia Kerttu Laine (Born: 1908)
+    Elsa Lehtonen (Born: 1905)
 
 ## 4.2. Family Generation
    Generate one family from period 6 (1910s), with a random number of children (1-5) and including the ages.
@@ -90,18 +90,18 @@ Running program in Windows at flags.:
     namegen.exe -p 6 -F -R -A
 
     Expected Output:<br>
-    --- Family 1 (Period 6) ---<br>
-    Father: Onni Kinnunen (Born: 1913)<br>
-    Mother: Lyyli Kinnunen (Born: 1916)<br>
-    Child 1 (F): Jenny Sofia Kinnunen<br>
-    Child 2 (M): Hannes Kinnunen<br>
+    --- Family 1 (Period 6) ---
+    Father: Onni Kinnunen (Born: 1913)
+    Mother: Lyyli Kinnunen (Born: 1916)
+    Child 1 (F): Jenny Sofia Kinnunen
+    Child 2 (M): Hannes Kinnunen
 
 # 5. Interactive Mode
 When you run namegen or namegen.exe without any flags, the program starts in Interactive Mode.
 
-    Interactive Menu Logic (Example):<br>
-    Period: Select period (1=1860s - 7=1920s, 0=Random):<br>
-    Couple/Family: Generate names for a couple (M+F)? (1=Yes, 0=No, default 0):<br>
+    Interactive Menu Logic (Example):
+    Period: Select period (1=1860s - 7=1920s, 0=Random):
+    Couple/Family: Generate names for a couple (M+F)? (1=Yes, 0=No, default 0):
     ...
 
 You find latest user manual in doc folder at tar-package.
