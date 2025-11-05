@@ -28,3 +28,22 @@ The main conclusion: While the new features (pair generation) are useful, they a
 <h3>2. Priority B & C: Usability, CLI and Features</h3>
 
 These improvements improve the user experience and expand the usability of the program.
+
+* A. Improvement 
+* B. Item Main Benefit Similar to  Previous Analysis
+
+
+* A. Testability/Randomness 
+* B. getopt_long() & --seed <n>
+* C. Randomness source and testability (determinism, getopt_long).
+
+* A. Output formats 
+* B. --json/--csv
+* C. Output formats and extensibility (JSON/CSV formats).
+
+* A. Data files
+* B. --data-dir
+* C. No direct equivalent, but related to documentation and usability.
+Weighted Names More realistic generation Output formats and extensibility (no direct equivalent).
+
+
