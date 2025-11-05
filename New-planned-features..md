@@ -7,18 +7,18 @@ These are the most critical improvements that should be made before new features
 * B.Corresponding Item from Previous Analysis
 <hr>
 
-<h2>Dynamic Memory (Unlimited Scalability)</h3>
+<h2>Dynamic Memory (Unlimited Scalability)</h2>
 
 * A. Fixed limits (MAX_NAMES) cause buffer overflow risk and limit usage. 
 * B. Memory and error handling (geometric growth). 
 
 
-<h2>CSV Handling (Data Validity)</h3>
+<h2>CSV Handling (Data Validity)</h2>
 
 * A. "strtok_r truncates names if they contain commas or quotes." 
 * B. CSV and input handling (quote support). 
 
-<h2>UTF-8 Validation (Internationalization)</h3>
+<h2>UTF-8 Validation (Internationalization)</h2>
 
 * A. "isalpha breaks UTF-8 names (e.g. Å, Ö)." 
 * B. Unicode / internationalization (isalpha issues). 
@@ -31,7 +31,7 @@ These are the most critical improvements that should be made before new features
 <p>
 The main conclusion: While the new features (pair generation) are useful, they are built on an unstable foundation if the most critical Priority A points are left unfixed. Names may be truncated or the program may crash (segfault) while loading data.</p>
 
-<h2>2. Priority B & C: Usability, CLI and Features</h3>
+<h2>2. Priority B & C: Usability, CLI and Features</h2>
 
 <p>These improvements improve the user experience and expand the usability of the program.</p>
 
