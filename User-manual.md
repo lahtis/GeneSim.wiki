@@ -18,22 +18,22 @@ This is the best method for generating larger batches of names.
 
 Running program in flags in Linux:
 
-namegen [FLAGS] [VALUES]
+    namegen [FLAGS] [VALUES]
 
 Running program in flags in Windows:
 
-namegen.exe [FLAGS] [VALUES]
+    namegen.exe [FLAGS] [VALUES]
 
 ## 2.2 Interactive Mode
 Run the program without any flags. The program will prompt you for the necessary parameters sequentially.
 
 Running program in Linux:
 
-namegen
+    namegen
 
 Running program in Windows:
 
-namegen.exe 
+    namegen.exe 
 
 # 3. Command Line Arguments (Flags)
 Use the flag -h to see all options directly within the program.
@@ -62,46 +62,46 @@ Flag (Short) | Flag (Long) | Purpose | Note
 
 # 4. Example Commands
 
- ## 4.1. Single Name Generation (3 names)
+## 4.1. Single Name Generation (3 names)
   Generate three (3) female names from period 5 (1900s), with a maximum of 2 middle names, at a 75% chance, including the year of birth.
 
-Running program in flags in Linux:
+Running program in Linux at flags.
 
-namegen -p 5 -g F -n 3 -A -M 2 -m 75
+    namegen -p 5 -g F -n 3 -A -M 2 -m 75
 
-Running program in flags in Windows:
+Running program in Windows at flags.:
 
-namegen.exe -p 5 -g F -n 3 -A -M 2 -m 75
+    namegen.exe -p 5 -g F -n 3 -A -M 2 -m 75
 
-Expected Output:<br>
-Helmi Lyydia Mäkinen (Born: 1902)<br>
-Sofia Kerttu Laine (Born: 1908)<br>
-Elsa Lehtonen (Born: 1905)<br>
+    Expected Output:<br>
+    Helmi Lyydia Mäkinen (Born: 1902)<br>
+    Sofia Kerttu Laine (Born: 1908)<br>
+    Elsa Lehtonen (Born: 1905)<br>
 
-  ## 4.2. Family Generation
+## 4.2. Family Generation
    Generate one family from period 6 (1910s), with a random number of children (1-5) and including the ages.
 
-Running program in flags in Linux:
+Running program in Linux at flags.:
 
-namegen -p 6 -F -R -A
+    namegen -p 6 -F -R -A
 
-Running program in flags in Windows:
+Running program in Windows at flags.:
 
-namegen.exe -p 6 -F -R -A
+    namegen.exe -p 6 -F -R -A
 
-Expected Output:<br>
---- Family 1 (Period 6) ---<br>
-Father: Onni Kinnunen (Born: 1913)<br>
-Mother: Lyyli Kinnunen (Born: 1916)<br>
-Child 1 (F): Jenny Sofia Kinnunen<br>
-Child 2 (M): Hannes Kinnunen<br>
+    Expected Output:<br>
+    --- Family 1 (Period 6) ---<br>
+    Father: Onni Kinnunen (Born: 1913)<br>
+    Mother: Lyyli Kinnunen (Born: 1916)<br>
+    Child 1 (F): Jenny Sofia Kinnunen<br>
+    Child 2 (M): Hannes Kinnunen<br>
 
 # 5. Interactive Mode
 When you run namegen or namegen.exe without any flags, the program starts in Interactive Mode.
 
-Interactive Menu Logic (Example):<br>
-Period: Select period (1=1860s - 7=1920s, 0=Random):<br>
-Couple/Family: Generate names for a couple (M+F)? (1=Yes, 0=No, default 0):<br>
-...
+    Interactive Menu Logic (Example):<br>
+    Period: Select period (1=1860s - 7=1920s, 0=Random):<br>
+    Couple/Family: Generate names for a couple (M+F)? (1=Yes, 0=No, default 0):<br>
+    ...
 
 You find latest user manual in doc folder at tar-package.
