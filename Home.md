@@ -38,4 +38,5 @@ This is more than a name generator; it's a character asset creation tool enginee
 Language: | Pure C. |
 Compatibility:  | Designed to work on both Windows and Linux environments (using #ifdef constructs). |
 Version: |  0.4.17  | (Development stage). |
-Data is based | https://www.tuomas.salste.net/suku/kela-etunimet.html#M1 research. There are a lot of ready-made names. |
+Lisence: |  GPL 3.0  |  |
+Data is based on: | https://www.tuomas.salste.net/suku/kela-etunimet.html#M1 research. There are a lot of historical names. |
