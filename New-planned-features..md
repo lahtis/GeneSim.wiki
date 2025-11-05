@@ -13,7 +13,7 @@ The main conclusion: While the new features (pair generation) are useful, they a
 
 ---
 
-## 2. Priority B & C: Usability, CLI and Features
+### 2. Priority B & C: Usability, CLI and Features
 
 These improvements improve the user experience and expand the usability of the program.
 
@@ -28,7 +28,7 @@ Weighted Names More realistic generation Output formats and extensibility (no di
 
 ---
 
-## 3. Priority D: Code Quality and Testing.
+### 3. Priority D: Code Quality and Testing.
 
 These improvements will streamline the long-term maintenance and development process.
 
