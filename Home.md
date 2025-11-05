@@ -32,9 +32,9 @@ Finnish Name Generator: Forge Authentic Historical Narratives! (v0.4.17) Stop us
 
 This is more than a name generator; it's a character asset creation tool engineered for narrative designers.
 
-
-Technical Specifications
-Language: Pure C.
-Compatibility: Designed to work on both Windows and Linux environments (using #ifdef constructs).
-Version: 0.4.17 (Development stage).
-Data is based on https://www.tuomas.salste.net/suku/kela-etunimet.html#M1 research. There are a lot of ready-made names.
+| Technical Specifications |  |
+| :--- | :--- | 
+Language: | Pure C. |
+Compatibility:  | Designed to work on both Windows and Linux environments (using #ifdef constructs). |
+Version: |  0.4.17  | (Development stage). |
+Data is based | https://www.tuomas.salste.net/suku/kela-etunimet.html#M1 research. There are a lot of ready-made names. |
