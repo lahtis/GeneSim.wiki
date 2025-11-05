@@ -23,7 +23,7 @@ These are the most critical improvements that should be made before new features
 * A. "isalpha breaks UTF-8 names (e.g. Å, Ö)." 
 * B. Unicode / internationalization (isalpha issues). 
 
-<h2>Error Handling (Reliability)</h3>
+<h2>Error Handling (Reliability)</h2>
 
 * A. Buffer overflow unchecked (strcpy) and ambiguous return values. 
 * B. Memory and error handling (check realloc/fopen). 
