@@ -2,32 +2,37 @@
 
 These are the most critical improvements that should be made before new features (such as JSON output or new family features) are developed.
 
-* Improvement Item
-* A Reason for High Priority
-* B.Corresponding Item from Previous Analysis
-<hr>
-
-<h2>Dynamic Memory (Unlimited Scalability)</h2>
-
-* A. Fixed limits (MAX_NAMES) cause buffer overflow risk and limit usage. 
-* B. Memory and error handling (geometric growth). 
-
-
-<h2>CSV Handling (Data Validity)</h2>
-
-* A. "strtok_r truncates names if they contain commas or quotes." 
-* B. CSV and input handling (quote support). 
-
-<h2>UTF-8 Validation (Internationalization)</h2>
-
-* A. "isalpha breaks UTF-8 names (e.g. Å, Ö)." 
-* B. Unicode / internationalization (isalpha issues). 
-
-<h2>Error Handling (Reliability)</h2>
-
-* A. Buffer overflow unchecked (strcpy) and ambiguous return values. 
-* B. Memory and error handling (check realloc/fopen). 
-
+<table>
+<tr>
+<th>Improvement Item</th>
+<th>Reason for High Priority</th>
+<th>Corresponding Item from Previous Analysis</th>
+<th>done</th>
+</tr>
+<tr>
+<td>Dynamic Memory (Unlimited Scalability)</td>
+<td>Fixed limits (MAX_NAMES) cause buffer overflow risk and limit usage.</td>
+<td>Memory and error handling (geometric growth).</td>
+<td></td>
+</tr>
+<tr>
+<td>CSV Handling (Data Validity)</td>
+<td>"strtok_r truncates names if they contain commas or quotes."</td>
+<td>CSV and input handling (quote support).</td>
+<td></td>
+</tr>
+<td>UTF-8 Validation (Internationalization)</td>
+<td>"isalpha breaks UTF-8 names (e.g. Å, Ö)."</td>
+<td>Unicode / internationalization (isalpha issues).</td>
+<td></td>
+</tr>
+<tr>
+<td>Error Handling (Reliability)</td>
+<td>Buffer overflow unchecked (strcpy) and ambiguous return values.</td>
+<td>Memory and error handling (check realloc/fopen).</td>
+<td></td>
+</tr>
+</table>
 <p>
 The main conclusion: While the new features (pair generation) are useful, they are built on an unstable foundation if the most critical Priority A points are left unfixed. Names may be truncated or the program may crash (segfault) while loading data.</p>
 
