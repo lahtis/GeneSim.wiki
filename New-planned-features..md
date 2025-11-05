@@ -2,7 +2,7 @@
 
 These are the most critical improvements that should be made before new features (such as JSON output or new family features) are developed.
 
-| Improvement Item | Reason for High Priority | Corresponding Item from Previous Analysis | done |
+| Improvement item | Reason for high priority | Corresponding item from previous analysis | done |
 | :--- | :--- | :--- | :---: |
 | Dynamic Memory (Unlimited Scalability) | Fixed limits (MAX_NAMES) cause buffer overflow risk and limit usage. | Memory and error handling (geometric growth). | |
 | CSV Handling (Data Validity) | "strtok_r truncates names if they contain commas or quotes." | CSV and input handling (quote support). | |
@@ -17,12 +17,12 @@ The main conclusion: While the new features (pair generation) are useful, they a
 
 These improvements improve the user experience and expand the usability of the program.
 
-| Improvement | CLI / Parameters | Main Benefit & Similar to Previous Analysis | done |
+| Improvement | Main benefit | Main benefit & Similar to previous analysis | done |
 | :--- | :--- | :--- | :---: |
 | Testability/Randomness | getopt_long() & --seed <n> | Randomness source and testability (determinism, getopt_long). | |
 | Output formats | --json/--csv | Output formats and extensibility (JSON/CSV formats). | |
 | Data files | --data-dir | No direct equivalent, but related to documentation and usability. | |
-| Weighted Names | | More realistic generation Output formats and extensibility (no direct equivalent). | |
+| Weighted Names | More realistic generation | Output formats and extensibility (no direct equivalent). | |
 
 Weighted Names More realistic generation Output formats and extensibility (no direct equivalent).
 
@@ -32,6 +32,9 @@ Weighted Names More realistic generation Output formats and extensibility (no di
 
 These improvements will streamline the long-term maintenance and development process.
 
-| Target | Description | done |
+| Improvement target | Main benefit | Main benefit & Similar to previous analysis | done |
 | :--- | :--- | :---: |
-| Code quality and testing | Streamline the long-term maintenance and development process. | |
+| Modules Division | Smaller files (config.c/h, csv.c/h). | Code structure (sharing the large main() function). | |
+| CI and Tests | Automatic quality control. | Testing and CI (GitHub Actions, unit tests). | |
+| Code style | Consistency | Minor bug fixes & code cleanups (stylization fixes). | |
+
