@@ -16,19 +16,23 @@ The program recognizes two usage modes based on whether it is run with or withou
 ## 2.1 Command Line Mode (Recommended)
 This is the best method for generating larger batches of names.
 
-Running program in flags in Linux.
+Running program in flags in Linux:
+
 namegen [FLAGS] [VALUES]
 
-Running program in flags in Window.
+Running program in flags in Windows:
+
 namegen.exe [FLAGS] [VALUES]
 
 ## 2.2 Interactive Mode
 Run the program without any flags. The program will prompt you for the necessary parameters sequentially.
 
-Running program in Linux.
+Running program in Linux:
+
 namegen
 
-Running program in Windows.
+Running program in Windows:
+
 namegen.exe 
 
 # 3. Command Line Arguments (Flags)
@@ -61,10 +65,12 @@ Flag (Short) | Flag (Long) | Purpose | Note
  ## 4.1. Single Name Generation (3 names)
   Generate three (3) female names from period 5 (1900s), with a maximum of 2 middle names, at a 75% chance, including the year of birth.
 
-Running program in flags in Linux.
+Running program in flags in Linux:
+
 namegen -p 5 -g F -n 3 -A -M 2 -m 75
 
-Running program in flags in Windows.
+Running program in flags in Windows:
+
 namegen.exe -p 5 -g F -n 3 -A -M 2 -m 75
 
 Expected Output:<br>
@@ -75,10 +81,12 @@ Elsa Lehtonen (Born: 1905)<br>
   ## 4.2. Family Generation
    Generate one family from period 6 (1910s), with a random number of children (1-5) and including the ages.
 
-Running program in flags in Linux.
+Running program in flags in Linux:
+
 namegen -p 6 -F -R -A
 
-Running program in flags in Windows.
+Running program in flags in Windows:
+
 namegen.exe -p 6 -F -R -A
 
 Expected Output:<br>
