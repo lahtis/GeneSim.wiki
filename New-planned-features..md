@@ -33,7 +33,7 @@ Weighted Names More realistic generation Output formats and extensibility (no di
 These improvements will streamline the long-term maintenance and development process.
 
 | Improvement target | Main benefit | Main benefit & Similar to previous analysis | done |
-| :--- | :--- | :---: |
+| :--- | :--- | :---: | :---: |
 | Modules Division | Smaller files (config.c/h, csv.c/h). | Code structure (sharing the large main() function). | |
 | CI and Tests | Automatic quality control. | Testing and CI (GitHub Actions, unit tests). | |
 | Code style | Consistency | Minor bug fixes & code cleanups (stylization fixes). | |
