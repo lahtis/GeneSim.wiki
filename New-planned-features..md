@@ -22,3 +22,9 @@ These are the most critical improvements that should be made before new features
 *  B. Buffer overflow unchecked (strcpy) and ambiguous return values. 
 *  C. Memory and error handling (check realloc/fopen).
 
+
+The main conclusion: While the new features (pair generation) are useful, they are built on an unstable foundation if the most critical Priority A points are left unfixed. Names may be truncated or the program may crash (segfault) while loading data.
+
+<h3>2. Priority B & C: Usability, CLI and Features</h3>
+
+These improvements improve the user experience and expand the usability of the program.
