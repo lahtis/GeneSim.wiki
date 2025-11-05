@@ -1,4 +1,5 @@
-Welcome to the Namegen wiki! There isn't much information here yet.
+Welcome to the GeneSim - Namegen wiki! 
+
 If you're looking for documentation on usage or development, see the program documentation under the doc directory. 
 
 # Namegen – Historical Name Generator
