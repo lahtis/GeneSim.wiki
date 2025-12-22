@@ -63,4 +63,27 @@ Generate 3 female names from the 1890s (Period 4) with a 45% middle name chance 
 
 ### 3.2. Game Asset Pipeline (JSON)
 Generate a reproducible family using a Seed. This ensures the exact same family is created every time — perfect for game builds:
-`namegen.exe --family --age --seed 998877 --output json --maiden-name
+`namegen.exe --family --age --seed 998877 --output json --maiden-name`
+
+
+
+### 3.3. Database Population (CSV)
+Generate 100 random individuals from the 1910s and save them to a spreadsheet-ready file:
+`namegen.exe -n 100 -p 6 -A --output csv > population.csv`
+
+---
+
+## 4. Technical Specifications
+
+* **Determinism:** The `--seed` flag ensures the random number generator produces the same sequence. This affects name selection, middle names, and age generation identically across all formats.
+* **Period Logic:** If data for a specific period is missing, the engine uses a "closest-match" fallback system to maintain historical groundedness.
+* **Data Integrity:** * **JSON:** Standardized array of objects.
+    * **CSV:** 5-column structure: *Firstname, Middlenames, Lastname, Gender, BirthYear*.
+* **Encoding:** All data is processed in **UTF-8**.
+
+---
+
+## 5. Troubleshooting
+* **Error: "Could not load data":** Ensure the `data/` folder exists in the same directory as the executable and contains the required CSV files.
+* **Wrong Characters on Windows:** The program attempts to set the console to UTF-8 automatically. If it fails, run `chcp 65001` before use.
+* **Language help not found:** Ensure the `docs/` folder contains `guidelines_fi.txt` and `guidelines_en.txt`.
