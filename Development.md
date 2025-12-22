@@ -46,3 +46,21 @@ To build NameGen on a Linux system or Windows (with GCC/MinGW installed), follow
 3. **Compile** by running:
    ```bash
    make
+4. Run the program:
+ ./bin/namegen --help
+
+🧪 Automated Testing
+We maintain high data quality through automated testing. The build system integrates directly with our Python test suite. The v1.3.0 suite now includes Family Verification, ensuring surnames and ages are correctly linked across generated family members.
+
+ make test
+
+The test suite validates:
+* JSON Integrity: Ensures output is 100% schema-compliant.
+* Family Logic: Confirms surname consistency and realistic age gaps.
+* Deterministic Seeding: Confirms that the --seed flag produces identical results across runs.
+
+📋 Technical Specifications
+* Language: Pure C (C99/C11 standard).
+* Memory Management: Efficient stack-based allocation for name buffers to prevent leaks.
+* Portability: Uses #ifdef _WIN32 / #ifdef __linux__ constructs for cross-platform console handling.
+* License: GPL v3.0.
