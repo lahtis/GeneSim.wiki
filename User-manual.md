@@ -22,14 +22,14 @@ Flag (Short) | Flag (Long) | Description | Default
 -A | --age | Include birth year/age in output. | Off
 -s <num> | --seed | (v1.2.0) Fixed seed for reproducible results. | Random
 
-# Output Formatting (v1.2.0)
+# 2.1 Output Formatting (v1.2.0)
 
 Flag (Short) | Flag (Long) | Description
 -- | -- | -- 
 -o <type> | --output | Format: text (default), json, or csv.
 -v | --verbose | Show debug info (e.g., how many names were loaded).
 
-# Generation Modes
+# 2.2 Generation Modes
 Flag | Mode | Description
 -- | -- | -- 
 none | singe | Generates individual names.
@@ -37,7 +37,7 @@ none | singe | Generates individual names.
 -F | Family | Generates a full family (Parents + Children).
 -R | Random | Used with -F to randomize number of kids (1-5).
 
-# Name Customization
+# 2.3 Name Customization
 * -M <1-3>: Set maximum number of middle names.
 * -m <0-100>: Probability (%) of receiving a middle name.
 * -S <name>: Force a specific surname for everyone generated.
