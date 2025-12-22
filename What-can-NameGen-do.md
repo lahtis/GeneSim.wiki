@@ -1,4 +1,4 @@
-Key Features: What can NameGen do?
+What can NameGen do?
 # 1. Build Instant, Believable Relationships
 * Couple & Family Generation: Instantly create married couples or full nuclear families. The engine automatically handles shared surnames and ensures birth years are mathematically and biologically consistent between parents and children.
 * Layered Middle Names: Design identities with depth. Set a maximum of three (3) middle names to generate authentic-sounding Finnish names (e.g., Jaakko Johannes Eemil Virtanen).
