@@ -1,42 +1,56 @@
-Welcome to the GeneSim - Namegen wiki! 
+# Welcome to the GeneSim - Namegen Wiki (v1.2.0)
+Namegen is an open-source, command-line based Finnish name simulator. It is the ultimate tool for game developers, TTRPG creators, and narrative designers who require historically accurate, culturally authentic, and uniquely structured Finnish names from the late 19th and early 20th centuries.
 
-If you're looking for documentation on usage or development, see the program documentation under the doc directory. 
+# 👨‍👩‍👧‍👦 Build a Complete Family Legacy
+Single Character Creation Generate unique characters with deep historical roots. The program doesn't just randomize names; it builds an identity based on the chosen era.
 
-# Namegen – Historical Name Generator
-Namegen is a command-line based application designed to generate authentic Finnish names from specific historical periods.
+* Gender Control: Specify male or female names, or let the generator decide.
+* Layered Middle Names: Design names with depth and tradition by setting 0–3 middle names (e.g., Jaakko Johannes Eemil Virtanen).
+* Age & Era Synchronization: Fully supports the --age flag, which calculates a logical birth year based on the selected historical period.
 
-Finnish Name Generator: Forge Authentic Historical Narratives! (v0.4.17) Stop using generic placeholder names. This tool is the ultimate solution for Game Developers, TTRPG creators, and narrative designers who need historically accurate, culturally authentic, and uniquely structured Finnish names from the late 19th and early 20th centuries.
+**Couple & Family Generation Mode** Instantly populate your world with believable relationships.
 
-# ✨ New: Couple Generation & Name Complexity!
+* Couple Mode: Create a pair with shared surnames and era-appropriate birth years.
+* Family Mode: Generate complete nuclear families where parent and child birth years are mathematically and biologically consistent.
+* Genealogical Accuracy: Includes support for maiden names (o.s. / nee) to facilitate complex family trees.
 
-## 👩‍❤️‍👨 Build Instant, Believable Relationships
+# 🛡️ Reliability for Production Pipelines
+Version 1.2.0 elevates Namegen from a creative tool to a reliable data engine for professional asset pipelines.
 
-* Couple Generation Mode: Instantly create married couples who automatically share the same, newly generated surname. Perfect for populating towns or establishing family lines with minimal effort.
-* New: Couple generation is now available via interactive prompt!
-* Layered Middle Names: Design names with depth and tradition. Set a maximum of three (3) middle names to generate complex, authentic-sounding Finnish identities (e.g., Jaakko Johannes Eemil Virtanen).
+* Deterministic Seeding (--seed): Lock the randomness. Using the same seed guarantees the exact same name, age, and family structure every time—essential for maintaining consistency across game builds.
+* Period-Specific Realism: Select specific eras (1860s to 1920s). Only historically accurate data is used, ensuring your world remains believable.
+* Production-Ready Export: * JSON: Validated, schema-correct output ready for direct injection into Unity, Unreal, or web databases.
+**  CSV: Standardized spreadsheet format for bulk population management in Excel or Google Sheets.
 
-## 🛡️ Reliability for Production Pipelines We provide more than just names; we provide reliable production assets.
+# 🎯 Ultimate Control for Content Creators
+* Bulk Generation: Use CLI flags for mass asset creation (e.g., -n 100 -p 5 --output json to create 100 historical characters).
+* Interactive Mode: Run the program without flags for a user-friendly, prompt-based experience.
+* Surname Override: Force a specific surname (e.g., -S Nieminen) for all generated characters—ideal for clans, factions, or specific family lines.
+* Automated Verification: Includes a Python-based test suite (test.py) to ensure data integrity, JSON validity, and seed consistency.
 
- * Period-Specific Realism: Select the exact historical era (from 1860s to 1920s) for your game setting. Only era-appropriate names are used, ensuring your world is always believable.
- * Validated Data (CRITICAL): Thanks to strict data validation, you receive 100% clean name strings. The program automatically rejects all non-name artifacts, numbers, and data errors during loading, ensuring smooth integration into your engine or database.
+# 🚀 Quick Start Examples
 
-## 🎯 Ultimate Control for Content Creators Designed for Bulk and Detail:
+**Bash**
 
-* Command Line: Use flags for mass asset generation and scripting (e.g., -p 5 -n 100 to create 100 names from the 1900s).
-* Interactive Mode: Run the program without flags and answer simple prompts—perfect for quick, ad-hoc character creation.
+Generate 1 family with ages and a fixed seed
 
-### Refined Control Features:
+ `./namegen --family --count 1 --age --seed 1233`
 
-* Mandatory Surname: Set a specific surname override (e.g., -S Nieminen) for all generated characters, ideal for designating members of a particular in-game clan or faction.
-* Fine-Tune Probability: Control the middle name chance (0–100%) to match the complexity level needed for your characters.
-* Clean Input/Output: Technical fixes ensure input buffer cleaning, eliminating common interactive errors and ensuring a smooth, fast workflow.
+Export 50 historical names to a JSON file
 
-This is more than a name generator; it's a character asset creation tool engineered for narrative designers.
+ `./namegen --count 50 --period 3 --output json --age > population.json`
+
+Create 10 males with 3 middle names from the 1880s
+
+ `./namegen --count 10 --gender m --middle 3 --period 2`
+
+
+# Technical Specifications
 
 | Technical Specifications |  |
 | :--- | :--- | 
 Language: | Pure C. |
 Compatibility:  | Designed to work on both Windows and Linux environments (using #ifdef constructs). |
-Version: |  0.4.17  | (Development stage). |
+Version: |  1.2.0  | (Development stage). |
 Lisence: |  GPL 3.0  |  |
 Data is based on: | https://www.tuomas.salste.net/suku/kela-etunimet.html#M1 research. There are a lot of historical names. |
