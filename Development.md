@@ -43,3 +43,16 @@ To build Namegen on a Linux system or Windows (with GCC installed), follow these
 3. **Compile** by running:
    ```bash
    make
+4. Run the program:
+
+`./bin/namegen --help`
+
+### 🧪 Automated Testing
+We maintain high data quality through automated testing. The build system integrates directly with our Python test suite:
+
+`make test`
+
+The test suite validates:
+* JSON Integrity: Ensures output is 100% schema-compliant.
+* CSV Formatting: Verifies correct column alignment.
+* Deterministic Seeding: Confirms that the --seed flag produces identical results across runs.
