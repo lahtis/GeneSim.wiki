@@ -1,6 +1,6 @@
-# Roadmap & Quality Assurance (v1.3.0)
+# Roadmap & Quality Assurance (v1.3.1)
 
-This page tracks the technical evolution of NameGen. The transition from v1.2.0 to v1.3.0 focused heavily on moving from an "experimental" codebase to a "production-ready" architecture.
+This page tracks the technical evolution of NameGen. The transition from v1.2.0 to v1.3.1 focused heavily on moving from an "experimental" codebase to a "production-ready" architecture.
 
 ---
 
