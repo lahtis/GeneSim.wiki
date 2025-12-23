@@ -1,6 +1,6 @@
 # Development and Build System
 
-**NameGen v1.3.0 (Xmas-Edition)** has been refactored into a modular architecture to ensure scalability, ease of maintenance, and professional-grade data handling.
+**NameGen v1.3.1 (Xmas-Edition)** has been refactored into a modular architecture to ensure scalability, ease of maintenance, and professional-grade data handling.
 
 ## 📂 Project Structure
 
