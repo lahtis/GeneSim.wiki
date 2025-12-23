@@ -5,7 +5,7 @@
 ## 1. Quick Start
 
 ### Installation
-1. Ensure `namegen.exe` is in a folder with the `/data` and `/docs` directories.
+1. Ensure `namegen.exe` is in a folder with the `/data` directories.
 2. **Windows Users:** For correct Finnish characters (ä, ö), the program attempts to set UTF-8, but you can manually run `chcp 65001` in your terminal if needed.
 3. Run the included `generate_samples.bat` to see the engine in action immediately.
 
@@ -54,6 +54,7 @@
 
 ### 3.1. Narrative Creation (Text)
 Generate 3 female names from the 1890s (Period 4) with a 45% middle name chance and birth years:
+
 `namegen.exe --period 4 --count 3 --female --middle-chance 45 --age`
 
 > **Output:**
@@ -63,12 +64,14 @@ Generate 3 female names from the 1890s (Period 4) with a 45% middle name chance 
 
 ### 3.2. Game Asset Pipeline (JSON)
 Generate a reproducible family using a Seed. This ensures the exact same family is created every time — perfect for game builds:
+
 `namegen.exe --family --age --seed 998877 --output json --maiden-name`
 
 
 
 ### 3.3. Database Population (CSV)
 Generate 100 random individuals from the 1910s and save them to a spreadsheet-ready file:
+
 `namegen.exe -n 100 -p 6 -A --output csv > population.csv`
 
 ---
