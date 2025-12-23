@@ -1,4 +1,4 @@
-# NameGen v1.3.0 (Xmas-Edition) - User Manual
+# NameGen v1.3.1 (Xmas-Edition) - User Manual
 
 **NameGen** is a powerful C-based command-line utility designed to generate authentic Finnish names from seven historical periods (1850–1920). It supports single characters, couples, and full families with logical age-consistency and professional data export options.
 
