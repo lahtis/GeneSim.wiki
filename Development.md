@@ -13,8 +13,7 @@ The project is organized into logical directories to separate source code from h
     * `logic.c`: Advanced simulation logic for families, couples, and birth year calculations.
     * `output.c`: Formatters for Plain Text, JSON, and CSV exports.
 * **`include/`**: Header files (`.h`) containing function prototypes, the `Args` structure, and `version.h`.
-* **`data/`**: CSV database files for first names and surnames.
-* **`docs/`**: Multilingual guideline files (e.g., `guidelines_fi.txt`).
+* **`data/`**: CSV database files for first names and surnames. Multilingual guideline files (e.g., `guidelines_fi.txt`).
 * **`bin/`**: (Created after build) Contains the final executable (`namegen.exe`).
 * **`obj/`**: (Created after build) Contains temporary object files.
 
@@ -50,7 +49,7 @@ To build NameGen on a Linux system or Windows (with GCC/MinGW installed), follow
  ./bin/namegen --help
 
 🧪 Automated Testing
-We maintain high data quality through automated testing. The build system integrates directly with our Python test suite. The v1.3.0 suite now includes Family Verification, ensuring surnames and ages are correctly linked across generated family members.
+We maintain high data quality through automated testing. The build system integrates directly with our Python test suite. The v1.3.1 suite now includes Family Verification, ensuring surnames and ages are correctly linked across generated family members.
 
  make test
 
