@@ -1,6 +1,6 @@
 # What can NameGen do?
 
-**NameGen v1.3.0 (Xmas-Edition)** is more than a simple randomizer; it is a sophisticated historical simulation engine designed to provide structurally sound Finnish identities.
+**NameGen v1.3.1 (Xmas-Edition)** is more than a simple randomizer; it is a sophisticated historical simulation engine designed to provide structurally sound Finnish identities.
 
 ---
 
@@ -42,7 +42,7 @@ Designed for both bulk generation and granular detail:
 
 ## Comparison: The Evolution of NameGen
 
-| Feature | v1.2.0 (Old) | v1.3.0 (Xmas-Edition) |
+| Feature | v1.2.0 (Old) | v1.3.1 (Xmas-Edition) |
 | :--- | :--- | :--- |
 | **Consistency** | Reproducible via `--seed` | Improved family-wide seed stability |
 | **Historical Data** | Basic 1860-1920 range | **7 Defined Periods** (1850-1920) |
