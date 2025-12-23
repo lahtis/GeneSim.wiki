@@ -1,4 +1,4 @@
-# Welcome to the GeneSim - NameGen Wiki (v1.3.0)
+# Welcome to the GeneSim - NameGen Wiki (v1.3.1)
 
 **NameGen** is an open-source, command-line based Finnish name simulator. It is the ultimate tool for game developers, TTRPG creators, and narrative designers who require historically accurate, culturally authentic, and uniquely structured Finnish names from the late 19th and early 20th centuries.
 
